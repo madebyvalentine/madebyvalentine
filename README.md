@@ -32,7 +32,7 @@ I tried that, but it didn't work as reliably as I needed it to. So over time I d
 
 I don't code alone. Every agent has a rank and a job. One builds, another checks, and nothing ships until the check passes.
 
-<img src="assets/army.svg" alt="Fable the marshal, Opus the general, Sonnet the knight and Codex the unseen shadow. Opus throws his orders to Codex." width="100%">
+<img src="assets/army.svg" alt="Fable the marshal, Opus the general, Sonnet the knight, and the two unseen Codex models Astra and Sol, summoned by Claude. Opus throws his orders to both." width="100%">
 
 <p align="center"><img src="assets/loadout.svg" alt="Three small shadows each carry a rune stone: Rust, SurrealDB and MCP."></p>
 
