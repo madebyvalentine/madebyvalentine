@@ -1,54 +1,41 @@
 <img src="assets/arise.svg" alt="Arise. Valentine, 17, AI-native engineer. A shadow Claude rises in the Shadow Realm and commands smaller shadows." width="100%">
 
-## Hello, I'm Valentine Buiten 👋
+## Hello, I'm Valentine 👀
 
-<img src="assets/status.svg" alt="Status window: Valentine, level 17, AI-native engineer, Shadow Commander, weapon Rust, base The Shadow Realm" align="right" width="340">
+<img src="assets/status.svg" alt="Status window: Valentine, level 17, AI-native engineer, Shadow Commander, weapon Rust" align="right" width="340">
 
-I build with AI, and AI builds with me. My whole setup lives on one VPS that I call the Shadow Realm. My MacBook is only the gate.
+As you might see I'm obsessed with Solo Leveling, since the day I saw that anime it has stayed with me ever since. I managed to combine my passion of tech and Solo Leveling together into my profile, so you better take a good look at it! (I hope you like it 😮)
 
-I am (Re)writing everything in Rust and actively building on [Second Brain](https://second-brain.site) with SurrealDB. And don't ask me which stack I'm using, because it's all Rust.
+I am actively (Re)writing everything I ever wrote in Rust and building mainly on [Second Brain](https://second-brain.site). Don't bother asking me which stack I'm using, because it's all going to be Rust anyway.
 
-I am an AI-native engineer, but you cannot call me a rusty vibe coder 😄
+If you're still reading you might notice that there are a lot of Claude and baby Claudes all over my profile. So you probably already guessed it, I am an AI-native engineer 😄 But wait, hold on there. When I'm talking about AI-native I don't mean that I am just some Rusty "vibe coder".
 
-I travel the world, so my office is wherever the Wi-Fi works.
+But you know, I could say anything I want about what I can do or am, so I'll let you be the judge of that part 😉
+
+For me it doesn't matter where I stay or go, because my shadow soldiers (my agents) are online whenever I need them, so the only thing holding me back is my wifi and attention for them.
+
+Now if you're interested you can learn a bit more about me (or should I say me and Claude?) by continuing to read my profile down below, hehe.
 
 <br clear="right">
 
 ## Main quest: Second Brain
 
-Most memory projects ask how to store things as well as possible. That is the easy part: walking into the gate.
-
 <img src="assets/gate.svg" alt="Two gates. Their agents walk in and only a few return, badly hurt. Mine walk in and all come back out with a few scratches, even when the gate turns red." width="100%">
 
-I ask the other question: how do you get the right thing back out, reliably and fast, from everything that exists and ever existed? A few scratches are fine. Not coming back is not.
+You know, I personally think most memory projects ask themselves the wrong question. They ask: how do I save what I need right now, so I can find it back later? They write summaries of what you are doing, to pick up from there next time.
 
-<p align="center"><img src="assets/recall.svg" alt="Every decision, every name, every number: recalled in one question."></p>
+I tried that, but it didn't work as reliably as I needed it to. So over time I discovered that I had to turn the question around: how do I find the right thing back, as reliably and as fast as possible, in everything that has ever been said?
 
-<p align="center">Second Brain is my answer: one memory that Claude and ChatGPT both read.<br>I use it every day and I build on it every day. Take a look at <a href="https://second-brain.site">second-brain.site</a>.</p>
-
-<p align="center"><img src="assets/stack.svg" alt="Rust, SurrealDB, MCP"></p>
+<p align="center"><img src="assets/philosophy.svg" alt="My philosophy. Others summarise first: edited in, edited out. Mine: whole in, whole out. That is exactly what I focus on with project Second Brain."></p>
 
 ## My shadow army
 
 I don't code alone. Every agent has a rank and a job. One builds, another checks, and nothing ships until the check passes.
 
-<p align="center">
-<img src="assets/shadow-fable.svg" alt="Fable, marshal, advisor" width="24%">
-<img src="assets/shadow-opus.svg" alt="Opus, general, orchestrator" width="24%">
-<img src="assets/shadow-sonnet.svg" alt="Sonnet, knight, builder" width="24%">
-<img src="assets/shadow-codex.svg" alt="Codex, unseen, a shadow summoned by Claude" width="24%">
-</p>
+<img src="assets/army.svg" alt="Fable the marshal, Opus the general, Sonnet the knight and Codex the unseen shadow. Opus throws his orders to Codex." width="100%">
 
-## How I work
-
-<img src="assets/stats.svg" alt="Stats: Rust 99, Automation 95, Shipping 90, Sleep 12" align="right" width="280">
-
-- If it can be Rust, it will be Rust.
-- Agents write all of the code. I set the direction and I own what ships.
-- Everything runs in the Shadow Realm, so it keeps working when I sleep, when I'm away and when my laptop is closed.
-
-<br clear="right">
+<p align="center"><img src="assets/loadout.svg" alt="Three small shadows each carry a rune stone: Rust, SurrealDB and MCP."></p>
 
 ## Current quests
 
-<img src="assets/quests.svg" alt="Quest log: open source my old projects in Rust, grow Second Brain, level up every day." width="100%">
+<img src="assets/quests.svg" alt="Quest log: build Second Brain, everything in Rust, level up every day." width="100%">
