@@ -4,7 +4,7 @@
 
 <img src="assets/status.svg" alt="Status window: Valentine, level 17, AI-native engineer, Shadow Commander, weapon Rust" align="right" width="340">
 
-As you might see I'm obsessed with Solo Leveling, since the day I saw that anime it has stayed with me ever since. I managed to combine my passion of tech and Solo Leveling together into my profile, so you better take a good look at it! (I hope you like it 😮)
+As you might see I'm obsessed with Solo Leveling. The day I saw that anime, it stayed with me ever since. I managed to combine my passion of tech and Solo Leveling together into my profile, so you better take a good look at it! (I hope you like it 😮)
 
 I am actively (Re)writing everything I ever wrote in Rust and building mainly on [Second Brain](https://second-brain.site). Don't bother asking me which stack I'm using, because it's all going to be Rust anyway.
 
