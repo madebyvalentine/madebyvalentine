@@ -30,12 +30,10 @@ I tried that, but it didn't work as reliably as I needed it to. So over time I d
 
 ## My shadow army
 
-I don't code alone. Every agent has a rank and a job. One builds, another checks, and nothing ships until the check passes.
+These are my shadow soldiers. Each one has their own role inside my army, and I command them whenever I need a task done. Opus decides how to delegate the work to all my soldiers, and Fable advises whenever it becomes too much of a fight for Opus.
 
-<img src="assets/army.svg" alt="Fable the marshal, Opus the general, Sonnet the knight, and the two unseen Codex models Astra and Sol, summoned by Claude. Opus throws his orders to both." width="100%">
-
-<p align="center"><img src="assets/loadout.svg" alt="Three small shadows each carry a rune stone: Rust, SurrealDB and MCP."></p>
+<img src="assets/army.svg" alt="Fable the marshal, Opus the general, Sonnet the knight, and the two unseen Codex models Astra and Sol, summoned by Claude. Opus throws his orders to both. Under them, their three weapons: Rust, SurrealDB and MCP." width="100%">
 
 ## Current quests
 
-<img src="assets/quests.svg" alt="Quest log: build Second Brain, everything in Rust, level up every day." width="100%">
+<img src="assets/quests.svg" alt="Quest log: build Second Brain, (re)writing everything in Rust, level up every day." width="100%">
